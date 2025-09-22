@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="BitmexTradeTests" time="6.13" tests="5" errors="3" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Repositories\TestsInterviewProject\target\test-classes;C:\Repositories\TestsInterviewProject\target\classes;C:\Users\User\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.0\junit-jupiter-5.10.0.jar;C:\Users\User\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\User\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\User\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\User\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.0\junit-jupiter-params-5.10.0.jar;C:\Users\User\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\User\.m2\repository\io\rest-assured\rest-assured\5.3.0\rest-assured-5.3.0.jar;C:\Users\User\.m2\repository\org\apache\groovy\groovy\4.0.6\groovy-4.0.6.jar;C:\Users\User\.m2\repository\org\apache\groovy\groovy-xml\4.0.6\groovy-xml-4.0.6.jar;C:\Users\User\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\User\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\User\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\User\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\User\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\User\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\User\.m2\repository\io\rest-assured\xml-path\5.3.0\xml-path-5.3.0.jar;C:\Users\User\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.2\jackson-databind-2.15.2.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.2\jackson-annotations-2.15.2.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.2\jackson-core-2.15.2.jar;C:\Users\User\.m2\repository\io\rest-assured\json-path\5.3.0\json-path-5.3.0.jar;C:\Users\User\.m2\repository\org\apache\groovy\groovy-json\4.0.6\groovy-json-4.0.6.jar;C:\Users\User\.m2\repository\io\rest-assured\rest-assured-common\5.3.0\rest-assured-common-5.3.0.jar;C:\Users\User\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Europe/Warsaw"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="GB"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-25\bin"/>
+    <property name="sun.java.command" value="C:\Users\User\AppData\Local\Temp\surefire9050454380677143171\surefirebooter-20250922235504501_3.jar C:\Users\User\AppData\Local\Temp\surefire9050454380677143171 2025-09-22T23-55-01_273-jvmRun1 surefire-20250922235504501_1tmp surefire_0-20250922235504501_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Repositories\TestsInterviewProject\target\test-classes;C:\Repositories\TestsInterviewProject\target\classes;C:\Users\User\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.0\junit-jupiter-5.10.0.jar;C:\Users\User\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\User\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\User\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\User\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.0\junit-jupiter-params-5.10.0.jar;C:\Users\User\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\User\.m2\repository\io\rest-assured\rest-assured\5.3.0\rest-assured-5.3.0.jar;C:\Users\User\.m2\repository\org\apache\groovy\groovy\4.0.6\groovy-4.0.6.jar;C:\Users\User\.m2\repository\org\apache\groovy\groovy-xml\4.0.6\groovy-xml-4.0.6.jar;C:\Users\User\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\User\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\User\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\User\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\User\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\User\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\User\.m2\repository\io\rest-assured\xml-path\5.3.0\xml-path-5.3.0.jar;C:\Users\User\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.2\jackson-databind-2.15.2.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.2\jackson-annotations-2.15.2.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.2\jackson-core-2.15.2.jar;C:\Users\User\.m2\repository\io\rest-assured\json-path\5.3.0\json-path-5.3.0.jar;C:\Users\User\.m2\repository\org\apache\groovy\groovy-json\4.0.6\groovy-json-4.0.6.jar;C:\Users\User\.m2\repository\io\rest-assured\rest-assured-common\5.3.0\rest-assured-common-5.3.0.jar;C:\Users\User\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\User"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-09-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-25"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Repositories\TestsInterviewProject"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\User\AppData\Local\Temp\surefire9050454380677143171\surefirebooter-20250922235504501_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25+37-LTS-3491"/>
+    <property name="user.name" value="User"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\User\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\User\AppData\Local\Temp\"/>
+    <property name="java.version" value="25"/>
+    <property name="user.dir" value="C:\Repositories\TestsInterviewProject"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-25\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon\;C:\Program Files\Git\cmd;C:\Program Files\Git\bin;C:\Programs\Maven\maven-mvnd-1.0.3-windows-amd64\mvn\bin;C:\Users\User\AppData\Local\Microsoft\WindowsApps;C:\Users\User\AppData\Local\Programs\Microsoft VS Code\bin;C:\Programs\Maven\maven-mvnd-1.0.3-windows-amd64\mvn\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2025.2.2\bin;C:\Users\User\Downloads\maven-mvnd-1.0.3-windows-amd64.tar.gz\maven-mvnd-1.0.3-windows-amd64\bin\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="25+37-LTS-3491"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="countZero_shouldReturnEmptyList" classname="BitmexTradeTests" time="2.159"/>
+  <testcase name="shouldReturnEthTrades" classname="BitmexTradeTests" time="1.248">
+    <error message="com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field &quot;side&quot; (class Trade), not marked as ignorable (5 known properties: &quot;symbol&quot;, &quot;price&quot;, &quot;trdMatchID&quot;, &quot;timestamp&quot;, &quot;size&quot;])&#10; at [Source: (String)&quot;[{&quot;timestamp&quot;:&quot;2025-09-22T13:37:59.333Z&quot;,&quot;symbol&quot;:&quot;ETHU25&quot;,&quot;side&quot;:&quot;Buy&quot;,&quot;size&quot;:22000,&quot;price&quot;:0.03715,&quot;tickDirection&quot;:&quot;PlusTick&quot;,&quot;trdMatchID&quot;:&quot;00000000-006d-1000-0000-001f6e9ef834&quot;,&quot;grossValue&quot;:817300,&quot;homeNotional&quot;:0.22,&quot;foreignNotional&quot;:0.008173,&quot;trdType&quot;:&quot;Regular&quot;},{&quot;timestamp&quot;:&quot;2025-09-22T13:37:02.401Z&quot;,&quot;symbol&quot;:&quot;ETHU25&quot;,&quot;side&quot;:&quot;Buy&quot;,&quot;size&quot;:100000,&quot;price&quot;:0.03712,&quot;tickDirection&quot;:&quot;PlusTick&quot;,&quot;trdMatchID&quot;:&quot;00000000-006d-1000-0000-001f6e9b2e92&quot;,&quot;grossValue&quot;:3712000,&quot;homeNotional&quot;:1,&quot;foreignNotion&quot;[truncated 839 chars]; line: 1, column: 68] (through reference chain: java.lang.Object[][0]-&gt;Trade[&quot;side&quot;])" type="java.lang.RuntimeException"><![CDATA[java.lang.RuntimeException: 
+com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "side" (class Trade), not marked as ignorable (5 known properties: "symbol", "price", "trdMatchID", "timestamp", "size"])
+ at [Source: (String)"[{"timestamp":"2025-09-22T13:37:59.333Z","symbol":"ETHU25","side":"Buy","size":22000,"price":0.03715,"tickDirection":"PlusTick","trdMatchID":"00000000-006d-1000-0000-001f6e9ef834","grossValue":817300,"homeNotional":0.22,"foreignNotional":0.008173,"trdType":"Regular"},{"timestamp":"2025-09-22T13:37:02.401Z","symbol":"ETHU25","side":"Buy","size":100000,"price":0.03712,"tickDirection":"PlusTick","trdMatchID":"00000000-006d-1000-0000-001f6e9b2e92","grossValue":3712000,"homeNotional":1,"foreignNotion"[truncated 839 chars]; line: 1, column: 68] (through reference chain: java.lang.Object[][0]->Trade["side"])
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:30)
+	at io.restassured.path.json.mapping.JsonPathObjectDeserializer$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.Jackson2Mapper.deserialize(Jackson2Mapper.groovy:58)
+	at io.restassured.mapper.ObjectMapper$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.parseWithJackson2(ObjectMapping.groovy:254)
+	at io.restassured.internal.mapping.ObjectMapping$parseWithJackson2$0.callStatic(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.deserialize(ObjectMapping.groovy:56)
+	at io.restassured.internal.mapping.ObjectMapping$deserialize.call(Unknown Source)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.as(RestAssuredResponseOptionsGroovyImpl.groovy:229)
+	at io.restassured.internal.RestAssuredResponseOptionsImpl.as(RestAssuredResponseOptionsImpl.java:169)
+	at BitmexTradeTests.getTrades(BitmexTradeTests.java:35)
+	at BitmexTradeTests.shouldReturnEthTrades(BitmexTradeTests.java:41)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "side" (class Trade), not marked as ignorable (5 known properties: "symbol", "price", "trdMatchID", "timestamp", "size"])
+ at [Source: (String)"[{"timestamp":"2025-09-22T13:37:59.333Z","symbol":"ETHU25","side":"Buy","size":22000,"price":0.03715,"tickDirection":"PlusTick","trdMatchID":"00000000-006d-1000-0000-001f6e9ef834","grossValue":817300,"homeNotional":0.22,"foreignNotional":0.008173,"trdType":"Regular"},{"timestamp":"2025-09-22T13:37:02.401Z","symbol":"ETHU25","side":"Buy","size":100000,"price":0.03712,"tickDirection":"PlusTick","trdMatchID":"00000000-006d-1000-0000-001f6e9b2e92","grossValue":3712000,"homeNotional":1,"foreignNotion"[truncated 839 chars]; line: 1, column: 68] (through reference chain: java.lang.Object[][0]->Trade["side"])
+	at com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException.from(UnrecognizedPropertyException.java:61)
+	at com.fasterxml.jackson.databind.DeserializationContext.handleUnknownProperty(DeserializationContext.java:1138)
+	at com.fasterxml.jackson.databind.deser.std.StdDeserializer.handleUnknownProperty(StdDeserializer.java:2224)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownProperty(BeanDeserializerBase.java:1709)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownVanilla(BeanDeserializerBase.java:1687)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:320)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177)
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:216)
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:26)
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:323)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4825)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3772)
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:28)
+	... 14 more
+]]></error>
+  </testcase>
+  <testcase name="reverseFalse_shouldReturnOldestFirst" classname="BitmexTradeTests" time="1.0">
+    <error message="com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field &quot;side&quot; (class Trade), not marked as ignorable (5 known properties: &quot;symbol&quot;, &quot;price&quot;, &quot;trdMatchID&quot;, &quot;timestamp&quot;, &quot;size&quot;])&#10; at [Source: (String)&quot;[{&quot;timestamp&quot;:&quot;2025-06-10T04:56:58.735Z&quot;,&quot;symbol&quot;:&quot;ETHU25&quot;,&quot;side&quot;:&quot;Sell&quot;,&quot;size&quot;:82000,&quot;price&quot;:0.0248,&quot;tickDirection&quot;:&quot;ZeroPlusTick&quot;,&quot;trdMatchID&quot;:&quot;00000000-006d-1000-0000-001989e551ef&quot;,&quot;grossValue&quot;:2033600,&quot;homeNotional&quot;:0.82,&quot;foreignNotional&quot;:0.020336,&quot;trdType&quot;:&quot;Regular&quot;},{&quot;timestamp&quot;:&quot;2025-06-10T05:00:04.290Z&quot;,&quot;symbol&quot;:&quot;ETHU25&quot;,&quot;side&quot;:&quot;Sell&quot;,&quot;size&quot;:81000,&quot;price&quot;:0.0248,&quot;tickDirection&quot;:&quot;ZeroPlusTick&quot;,&quot;trdMatchID&quot;:&quot;00000000-006d-1000-0000-001989ea73a6&quot;,&quot;grossValue&quot;:2008800,&quot;homeNotional&quot;:0.81,&quot;fo&quot;[truncated 851 chars]; line: 1, column: 68] (through reference chain: java.lang.Object[][0]-&gt;Trade[&quot;side&quot;])" type="java.lang.RuntimeException"><![CDATA[java.lang.RuntimeException: 
+com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "side" (class Trade), not marked as ignorable (5 known properties: "symbol", "price", "trdMatchID", "timestamp", "size"])
+ at [Source: (String)"[{"timestamp":"2025-06-10T04:56:58.735Z","symbol":"ETHU25","side":"Sell","size":82000,"price":0.0248,"tickDirection":"ZeroPlusTick","trdMatchID":"00000000-006d-1000-0000-001989e551ef","grossValue":2033600,"homeNotional":0.82,"foreignNotional":0.020336,"trdType":"Regular"},{"timestamp":"2025-06-10T05:00:04.290Z","symbol":"ETHU25","side":"Sell","size":81000,"price":0.0248,"tickDirection":"ZeroPlusTick","trdMatchID":"00000000-006d-1000-0000-001989ea73a6","grossValue":2008800,"homeNotional":0.81,"fo"[truncated 851 chars]; line: 1, column: 68] (through reference chain: java.lang.Object[][0]->Trade["side"])
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:30)
+	at io.restassured.path.json.mapping.JsonPathObjectDeserializer$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.Jackson2Mapper.deserialize(Jackson2Mapper.groovy:58)
+	at io.restassured.mapper.ObjectMapper$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.parseWithJackson2(ObjectMapping.groovy:254)
+	at io.restassured.internal.mapping.ObjectMapping$parseWithJackson2$0.callStatic(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.deserialize(ObjectMapping.groovy:56)
+	at io.restassured.internal.mapping.ObjectMapping$deserialize.call(Unknown Source)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.as(RestAssuredResponseOptionsGroovyImpl.groovy:229)
+	at io.restassured.internal.RestAssuredResponseOptionsImpl.as(RestAssuredResponseOptionsImpl.java:169)
+	at BitmexTradeTests.getTrades(BitmexTradeTests.java:35)
+	at BitmexTradeTests.reverseFalse_shouldReturnOldestFirst(BitmexTradeTests.java:55)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "side" (class Trade), not marked as ignorable (5 known properties: "symbol", "price", "trdMatchID", "timestamp", "size"])
+ at [Source: (String)"[{"timestamp":"2025-06-10T04:56:58.735Z","symbol":"ETHU25","side":"Sell","size":82000,"price":0.0248,"tickDirection":"ZeroPlusTick","trdMatchID":"00000000-006d-1000-0000-001989e551ef","grossValue":2033600,"homeNotional":0.82,"foreignNotional":0.020336,"trdType":"Regular"},{"timestamp":"2025-06-10T05:00:04.290Z","symbol":"ETHU25","side":"Sell","size":81000,"price":0.0248,"tickDirection":"ZeroPlusTick","trdMatchID":"00000000-006d-1000-0000-001989ea73a6","grossValue":2008800,"homeNotional":0.81,"fo"[truncated 851 chars]; line: 1, column: 68] (through reference chain: java.lang.Object[][0]->Trade["side"])
+	at com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException.from(UnrecognizedPropertyException.java:61)
+	at com.fasterxml.jackson.databind.DeserializationContext.handleUnknownProperty(DeserializationContext.java:1138)
+	at com.fasterxml.jackson.databind.deser.std.StdDeserializer.handleUnknownProperty(StdDeserializer.java:2224)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownProperty(BeanDeserializerBase.java:1709)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownVanilla(BeanDeserializerBase.java:1687)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:320)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177)
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:216)
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:26)
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:323)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4825)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3772)
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:28)
+	... 14 more
+]]></error>
+  </testcase>
+  <testcase name="invalidSymbol_shouldReturnEmptyOrError" classname="BitmexTradeTests" time="0.804"/>
+  <testcase name="noCountParam_shouldUseDefault" classname="BitmexTradeTests" time="0.591">
+    <error message="com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field &quot;side&quot; (class Trade), not marked as ignorable (5 known properties: &quot;symbol&quot;, &quot;price&quot;, &quot;trdMatchID&quot;, &quot;timestamp&quot;, &quot;size&quot;])&#10; at [Source: (String)&quot;[{&quot;timestamp&quot;:&quot;2025-09-22T13:37:59.333Z&quot;,&quot;symbol&quot;:&quot;ETHU25&quot;,&quot;side&quot;:&quot;Buy&quot;,&quot;size&quot;:22000,&quot;price&quot;:0.03715,&quot;tickDirection&quot;:&quot;PlusTick&quot;,&quot;trdMatchID&quot;:&quot;00000000-006d-1000-0000-001f6e9ef834&quot;,&quot;grossValue&quot;:817300,&quot;homeNotional&quot;:0.22,&quot;foreignNotional&quot;:0.008173,&quot;trdType&quot;:&quot;Regular&quot;},{&quot;timestamp&quot;:&quot;2025-09-22T13:37:02.401Z&quot;,&quot;symbol&quot;:&quot;ETHU25&quot;,&quot;side&quot;:&quot;Buy&quot;,&quot;size&quot;:100000,&quot;price&quot;:0.03712,&quot;tickDirection&quot;:&quot;PlusTick&quot;,&quot;trdMatchID&quot;:&quot;00000000-006d-1000-0000-001f6e9b2e92&quot;,&quot;grossValue&quot;:3712000,&quot;homeNotional&quot;:1,&quot;foreignNotion&quot;[truncated 26446 chars]; line: 1, column: 68] (through reference chain: java.lang.Object[][0]-&gt;Trade[&quot;side&quot;])" type="java.lang.RuntimeException"><![CDATA[java.lang.RuntimeException: 
+com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "side" (class Trade), not marked as ignorable (5 known properties: "symbol", "price", "trdMatchID", "timestamp", "size"])
+ at [Source: (String)"[{"timestamp":"2025-09-22T13:37:59.333Z","symbol":"ETHU25","side":"Buy","size":22000,"price":0.03715,"tickDirection":"PlusTick","trdMatchID":"00000000-006d-1000-0000-001f6e9ef834","grossValue":817300,"homeNotional":0.22,"foreignNotional":0.008173,"trdType":"Regular"},{"timestamp":"2025-09-22T13:37:02.401Z","symbol":"ETHU25","side":"Buy","size":100000,"price":0.03712,"tickDirection":"PlusTick","trdMatchID":"00000000-006d-1000-0000-001f6e9b2e92","grossValue":3712000,"homeNotional":1,"foreignNotion"[truncated 26446 chars]; line: 1, column: 68] (through reference chain: java.lang.Object[][0]->Trade["side"])
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:30)
+	at io.restassured.path.json.mapping.JsonPathObjectDeserializer$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.Jackson2Mapper.deserialize(Jackson2Mapper.groovy:58)
+	at io.restassured.mapper.ObjectMapper$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.parseWithJackson2(ObjectMapping.groovy:254)
+	at io.restassured.internal.mapping.ObjectMapping$parseWithJackson2$0.callStatic(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.deserialize(ObjectMapping.groovy:56)
+	at io.restassured.internal.mapping.ObjectMapping$deserialize.call(Unknown Source)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.as(RestAssuredResponseOptionsGroovyImpl.groovy:229)
+	at io.restassured.internal.RestAssuredResponseOptionsImpl.as(RestAssuredResponseOptionsImpl.java:169)
+	at BitmexTradeTests.noCountParam_shouldUseDefault(BitmexTradeTests.java:100)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "side" (class Trade), not marked as ignorable (5 known properties: "symbol", "price", "trdMatchID", "timestamp", "size"])
+ at [Source: (String)"[{"timestamp":"2025-09-22T13:37:59.333Z","symbol":"ETHU25","side":"Buy","size":22000,"price":0.03715,"tickDirection":"PlusTick","trdMatchID":"00000000-006d-1000-0000-001f6e9ef834","grossValue":817300,"homeNotional":0.22,"foreignNotional":0.008173,"trdType":"Regular"},{"timestamp":"2025-09-22T13:37:02.401Z","symbol":"ETHU25","side":"Buy","size":100000,"price":0.03712,"tickDirection":"PlusTick","trdMatchID":"00000000-006d-1000-0000-001f6e9b2e92","grossValue":3712000,"homeNotional":1,"foreignNotion"[truncated 26446 chars]; line: 1, column: 68] (through reference chain: java.lang.Object[][0]->Trade["side"])
+	at com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException.from(UnrecognizedPropertyException.java:61)
+	at com.fasterxml.jackson.databind.DeserializationContext.handleUnknownProperty(DeserializationContext.java:1138)
+	at com.fasterxml.jackson.databind.deser.std.StdDeserializer.handleUnknownProperty(StdDeserializer.java:2224)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownProperty(BeanDeserializerBase.java:1709)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownVanilla(BeanDeserializerBase.java:1687)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:320)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177)
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:216)
+	at com.fasterxml.jackson.databind.deser.std.ObjectArrayDeserializer.deserialize(ObjectArrayDeserializer.java:26)
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:323)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4825)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3772)
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:28)
+	... 13 more
+]]></error>
+  </testcase>
+</testsuite>
