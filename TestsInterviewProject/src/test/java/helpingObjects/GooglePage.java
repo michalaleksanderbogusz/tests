@@ -1,7 +1,6 @@
 package helpingObjects;
 
 import org.openqa.selenium.By;
-import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -17,7 +16,7 @@ public class GooglePage {
     private static final By SEARCH_INPUT = By.name("q");
     private static final By FIRST_RESULT_HEADER = By.cssSelector("h3");
     private static final By COOKIE_ACCEPT_BUTTON = By.xpath("//button[contains(text(),'I agree')]");
-    private static final By BODY_BUTTON = By.cssSelector("body.EM1Mrb");
+    private static final By BODY_BUTTON = By.xpath("//button[@id='L2AGLb']//div[1]");
 
     public GooglePage(WebDriver driver, Duration timeout) {
         this.driver = driver;
@@ -39,9 +38,7 @@ public class GooglePage {
     public void clickBodyButtonIfPresent() {
         try {
             WebElement button = driver.findElement(BODY_BUTTON);
-            JavascriptExecutor js = (JavascriptExecutor) driver;
-            js.executeScript("arguments[0].scrollIntoView(true);", button);
-            js.executeScript("arguments[0].click();", button);
+            button.click();
         } catch (Exception ignored) {
         }
     }
