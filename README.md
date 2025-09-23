@@ -3,6 +3,7 @@
 This Java project fetches data from BitMEX and generates a weekly summary for the 10 most liquid instruments.
 Moreover this project contains trading tests consisted of 5 test cases verifying financial instruments.
 In addition to that there is a test verifying browser behavior in separate threads and checking the google page headers.
+The solution to the 4th task can be found in the separate text file.
 
 ## Requirements
 
@@ -17,7 +18,7 @@ In addition to that there is a test verifying browser behavior in separate threa
 
 mvn clean compile
 
-3. Rum the project
+3. Run the project
 
 mvn exec:java
 
