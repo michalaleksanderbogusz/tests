@@ -1,4 +1,4 @@
-# TestInterviewProject
+# Test Interview Project
 
 This Java project fetches data from BitMEX and generates a weekly summary for the 10 most liquid instruments.
 Moreover this project contains trading tests consisted of 5 test cases verifying financial instruments.
