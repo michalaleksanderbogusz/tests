@@ -1,0 +1,4 @@
+It is unable to automate captch'a using selenium - maybe it's possible to handle it in another way, but not using UI tests.
+Test is not finished due to this fact.
+
+Moreover I didn't manage to handle google data privacy popup up - solution should be found - standard one using even js is not working in this case.
