@@ -1,4 +1,4 @@
-package example;
+package instrumentsSummary;
 
 import io.restassured.RestAssured;
 import io.restassured.response.Response;

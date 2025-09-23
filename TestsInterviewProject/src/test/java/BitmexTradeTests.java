@@ -1,5 +1,7 @@
 import java.time.Instant;
 import java.util.List;
+
+import helpingObjects.Trade;
 import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 import org.junit.jupiter.api.BeforeAll;

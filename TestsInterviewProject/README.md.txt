@@ -1,23 +1,13 @@
 # TestInterviewProject
 
 This Java project fetches data from BitMEX and generates a weekly summary for the 10 most liquid instruments.
+Moreover this project contains trading tests consisted of 5 test cases verifying financial instruments.
+In addition to that there is a test verifying browser behavior in separate threads and checking the google page headers.
 
 ## Requirements
 
 - Java 21
 - Maven 3.x
-
-## Project Structure
-
-
-TestsInterviewProject/
-├─ pom.xml
-└─ src/
-└─ main/
-└─ java/
-└─ example/
-└─ BitmexWeeklySummary.java
-
 
 ## How to Run
 
@@ -32,5 +22,9 @@ mvn clean compile
 mvn exec:java
 
 If everything is configured correctly, the console will display a weekly summary for the 10 most liquid instruments.
+
+4. Run the tests using Junit runner.
+
+In case of any problems of discrepancies it is advised to contact with creator of this code under the mobile number: 00 48 510 141 137
 
 
