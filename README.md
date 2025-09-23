@@ -3,6 +3,7 @@
 This Java project fetches data from BitMEX and generates a weekly summary for the 10 most liquid instruments.
 Moreover this project contains trading tests consisted of 5 test cases verifying financial instruments.
 In addition to that there is a test verifying browser behavior in separate threads and checking the google page headers.
+This task is not done entirely as the creator of this repo has some doubts how to handle it - doubts summarized in: Task 3 Comments file.
 The solution to the 4th task can be found in the separate text file.
 
 ## Requirements
